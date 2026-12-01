@@ -1,1 +1,1 @@
-# c-Programming-Practice
+# C-Programming-Practice
